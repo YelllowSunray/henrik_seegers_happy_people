@@ -43,6 +43,8 @@ type CmsValue =
 
 type CmsContextValue = {
   enabled: boolean;
+  /** True once Firebase (or an edit) has replaced the first local copy. */
+  fresh: boolean;
   ready: boolean;
   content: HomepageContent;
   saveState: SaveState;
@@ -120,6 +122,7 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
   const [content, setContent] = useState<HomepageContent>(
     getDefaultHomepageContent,
   );
+  const [fresh, setFresh] = useState(false);
   const [ready, setReady] = useState(false);
   const [saveState, setSaveState] = useState<SaveState>("idle");
   const [error, setError] = useState<string | null>(null);
@@ -276,6 +279,7 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
         latest.current = next;
         if (remoteMs) lastWrittenMs.current = remoteMs;
         setContent(next);
+        setFresh(true);
         setReady(true);
       },
       (err) => {
@@ -285,7 +289,11 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
     );
     return () => {
       unsub();
-      if (saveTimer.current) clearTimeout(saveTimer.current);
+      if (saveTimer.current) {
+        clearTimeout(saveTimer.current);
+        saveTimer.current = null;
+        void persist(latest.current);
+      }
       if (priceTimer.current) clearTimeout(priceTimer.current);
     };
   }, [enabled]);
@@ -340,6 +348,7 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
 
   const setPath = useCallback(
     (path: string, value: CmsValue) => {
+      setFresh(true);
       setContent((prev) => {
         const next = setAtPath(prev, path, value);
         // Debounce price sync so mid-typing (€2 → €20) doesn't thrash related copy.
@@ -371,6 +380,11 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
 
   const exitCms = useCallback(() => {
     if (!hasReadingPin()) commitReadingPin(peekReadingPin());
+    if (saveTimer.current) {
+      clearTimeout(saveTimer.current);
+      saveTimer.current = null;
+      void persist(latest.current);
+    }
     void (async () => {
       await signOut();
       if (pathname === "/admin" || pathname.startsWith("/admin/")) {
@@ -382,6 +396,7 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
   const value = useMemo<CmsContextValue>(
     () => ({
       enabled,
+      fresh,
       ready,
       content,
       saveState,
@@ -390,7 +405,7 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
       setPath,
       exitCms,
     }),
-    [enabled, ready, content, saveState, error, tabWarning, setPath, exitCms],
+    [enabled, fresh, ready, content, saveState, error, tabWarning, setPath, exitCms],
   );
 
   return (
@@ -552,14 +567,14 @@ function AdminPreviewBar() {
 /** Read live CMS value when editing; otherwise fall back to server-rendered value. */
 export function useCmsValue(path: string, fallback: string): string {
   const cms = useCmsOptional();
-  if (!cms?.enabled) return fallback;
-  const live = getAtPath(cms.content, path);
+  if (!cms?.enabled && !cms?.fresh) return fallback;
+  const live = cms ? getAtPath(cms.content, path) : undefined;
   return typeof live === "string" ? live : fallback;
 }
 
 export function useCmsList(path: string, fallback: string[]): string[] {
   const cms = useCmsOptional();
-  if (!cms?.enabled) return fallback;
-  const live = getAtPath(cms.content, path);
+  if (!cms?.enabled && !cms?.fresh) return fallback;
+  const live = cms ? getAtPath(cms.content, path) : undefined;
   return Array.isArray(live) ? (live as string[]) : fallback;
 }

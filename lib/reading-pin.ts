@@ -215,36 +215,61 @@ function readPin(): ReadingPin | null {
   }
 }
 
+function aliasIds(id: string) {
+  const ids = [id];
+  const hash = id.match(/^(.*)#(\d+)$/);
+  if (hash) ids.push(`${hash[1]}.${hash[2]}`);
+  const dot = id.match(/^(.*)\.(\d+)$/);
+  if (dot) ids.push(`${dot[1]}#${dot[2]}`);
+  return ids;
+}
+
+function offsetInText(text: string, pin: ReadingPin) {
+  const needle = pin.snippet.trim();
+  if (needle) {
+    const at = text.indexOf(needle);
+    if (at >= 0) return at;
+  }
+  return Math.min(Math.max(0, pin.offset ?? 0), text.length);
+}
+
 function fieldFor(
   pin: ReadingPin,
 ): { el: HTMLTextAreaElement | HTMLElement; offset: number } | null {
   const path = pin.id.split("#")[0] ?? pin.id;
   const needle = pin.snippet.trim();
-  const area = document.querySelector<HTMLTextAreaElement>(
+  const joined = document.querySelector<HTMLTextAreaElement>(
     `textarea[data-cms-pin="${quoteAttr(path)}"]`,
   );
-  if (area) {
+  if (joined) {
     return {
-      el: area,
-      offset: absoluteOffset(pin.id, pin.offset ?? 0, area.value, pin.snippet ?? ""),
+      el: joined,
+      offset: absoluteOffset(pin.id, pin.offset ?? 0, joined.value, pin.snippet ?? ""),
     };
   }
 
-  const exact = document.querySelector<HTMLElement>(
-    `[data-cms-pin="${quoteAttr(pin.id)}"]`,
-  );
-  if (exact) {
-    const text = exact.textContent ?? "";
-    const at = needle ? text.indexOf(needle) : -1;
-    return { el: exact, offset: at >= 0 ? at : Math.min(pin.offset ?? 0, text.length) };
+  for (const id of aliasIds(pin.id)) {
+    const area = document.querySelector<HTMLTextAreaElement>(
+      `textarea[data-cms-pin="${quoteAttr(id)}"]`,
+    );
+    if (!area) continue;
+    return { el: area, offset: offsetInText(area.value, pin) };
+  }
+
+  for (const id of aliasIds(pin.id)) {
+    const exact = document.querySelector<HTMLElement>(
+      `[data-cms-pin="${quoteAttr(id)}"]`,
+    );
+    if (!exact) continue;
+    return { el: exact, offset: offsetInText(exact.textContent ?? "", pin) };
   }
 
   if (!needle) return null;
   const parts = document.querySelectorAll<HTMLElement>(
-    `[data-cms-pin^="${quoteAttr(path)}#"]`,
+    `[data-cms-pin^="${quoteAttr(path)}#"], [data-cms-pin^="${quoteAttr(path)}."]`,
   );
   for (const el of parts) {
-    const text = el.textContent ?? "";
+    const text = el instanceof HTMLTextAreaElement ? el.value : (el.textContent ?? "");
     const at = text.indexOf(needle);
     if (at >= 0) return { el, offset: at };
   }

@@ -70,13 +70,14 @@ export function CmsMeetingBlocks({
 }) {
   const cms = useCmsOptional();
   const enabled = Boolean(cms?.enabled);
-  const live = enabled
+  const showLive = Boolean(cms && (enabled || cms.fresh));
+  const live = showLive
     ? (() => {
         const raw = cms!.content.meeting.blocks;
         return Array.isArray(raw) && raw.length > 0 ? raw : blocks;
       })()
     : blocks;
-  const liveBridge = enabled ? cms!.content.meeting.bridge : bridge;
+  const liveBridge = showLive ? cms!.content.meeting.bridge : bridge;
   const lastIndex = live.length - 1;
 
   const itemRefs = useRef<(HTMLElement | null)[]>([]);

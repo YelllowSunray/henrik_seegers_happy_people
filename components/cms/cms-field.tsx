@@ -127,8 +127,9 @@ export function CmsField({
   const Tag = as;
 
   const enabled = Boolean(cms?.enabled);
-  const live = enabled ? readPath(cms!.content, path) : value;
-  const text = typeof live === "string" ? live : value;
+  const stored =
+    cms && (enabled || cms.fresh) ? readPath(cms.content, path) : undefined;
+  const text = typeof stored === "string" ? stored : value;
 
   // Local draft so iOS Safari isn't fighting a remote-controlled value mid-keystroke.
   const [draft, setDraft] = useState(text);
@@ -229,12 +230,9 @@ export function CmsParagraphs({
   const cms = useCmsOptional();
   const ref = useRef<HTMLTextAreaElement>(null);
   const enabled = Boolean(cms?.enabled);
-  const live = enabled
-    ? (() => {
-        const raw = readPath(cms!.content, path);
-        return Array.isArray(raw) ? (raw as string[]) : values;
-      })()
-    : values;
+  const stored =
+    cms && (enabled || cms.fresh) ? readPath(cms.content, path) : undefined;
+  const live = Array.isArray(stored) ? (stored as string[]) : values;
 
   const joined = asList ? live.join("\n") : live.join("\n\n");
   const [draft, setDraft] = useState(joined);

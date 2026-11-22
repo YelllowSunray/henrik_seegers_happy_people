@@ -1,7 +1,7 @@
 "use client";
 
 import { CmsField } from "@/components/cms/cms-field";
-import { useCmsOptional, useCmsValue } from "@/components/cms/cms-provider";
+import { useCmsValue } from "@/components/cms/cms-provider";
 
 export function ZoomMeetingJoin({
   url,
@@ -12,9 +12,8 @@ export function ZoomMeetingJoin({
   joinLabel: string;
   missingLabel: string;
 }) {
-  const cms = useCmsOptional();
   const liveUrl = useCmsValue("zoom.url", url);
-  const href = (cms?.enabled ? liveUrl : url).trim();
+  const href = liveUrl.trim();
 
   return (
     <div>
