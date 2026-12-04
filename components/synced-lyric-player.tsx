@@ -205,9 +205,18 @@ function playFromUserGesture(src: string, playerId: string): void {
     });
 }
 
-/** Line from viewport top where a widget counts as “at the top” (below sticky header). */
+function viewHeight() {
+  return window.visualViewport?.height ?? window.innerHeight;
+}
+
+/**
+ * Where a player counts as the one you're reading.
+ * Phones: once its top reaches mid-screen. Desktop: just under the header.
+ */
 function handoffLine() {
-  return Math.min(215, Math.max(128, window.innerHeight * 0.22));
+  const height = viewHeight();
+  if (window.innerWidth <= 820) return Math.max(200, height * 0.55);
+  return Math.min(215, Math.max(128, height * 0.22));
 }
 
 function visibleRatio(rect: DOMRect): number {
@@ -382,13 +391,15 @@ async function playWithUnlock(
     mediaUnlocked = true;
     return true;
   } catch {
-    if (!mediaUnlocked) {
+    // A new file after the first tap is not a fresh gesture. iOS still
+    // allows a muted play on the same element; unmute keeps the sound on.
+    if (autoplay || !mediaUnlocked) {
       try {
         audio.muted = true;
         await audio.play();
         audio.muted = false;
         mediaUnlocked = true;
-        return true;
+        return !audio.muted && !audio.paused;
       } catch {
         try {
           audio.muted = false;
@@ -426,10 +437,14 @@ async function playSrc(
 
   if (!sameSrc(audio.src || "", abs)) {
     audio.src = abs;
-    try {
-      audio.load();
-    } catch {
-      /* ignore */
+    // load() clears the iOS playback token from the first tap, so the next
+    // song can never start from a scroll. Setting src is enough once unlocked.
+    if (!mediaUnlocked) {
+      try {
+        audio.load();
+      } catch {
+        /* ignore */
+      }
     }
   }
 
@@ -457,10 +472,9 @@ async function playSrc(
     return ok;
   }
 
-  if (
-    opts?.autoplay &&
-    audio.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA
-  ) {
+  // Play now. Waiting for canplay calls load(), which iOS treats as a new file
+  // that needs another tap.
+  if (mediaUnlocked) {
     const quick = await playWithUnlock(audio, true);
     if (generation !== playGeneration) return false;
     if (quick) {
@@ -763,6 +777,8 @@ function ensureScrollListening() {
   };
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", onScroll, { passive: true });
+  window.visualViewport?.addEventListener("scroll", onScroll, { passive: true });
+  window.visualViewport?.addEventListener("resize", onScroll, { passive: true });
   ensureGestureListening();
   scheduleInitialAutoplayBurst();
 }
