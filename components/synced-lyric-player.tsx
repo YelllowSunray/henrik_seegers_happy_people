@@ -51,6 +51,8 @@ let routePersistPlaying = false;
  * Homepage autoplay and route-resume must not start a track there.
  */
 let suppressAutomaticMusic = false;
+/** Gespreksmodus stopped the song. Stay stopped until the visitor presses play. */
+let conversationMusicHold = false;
 /** Set when page/app backgrounds while music should resume on return. */
 let resumeAfterBackground = false;
 const RESUME_STORAGE_KEY = "hssc-audio-resume";
@@ -85,7 +87,7 @@ function getSharedAudio(): HTMLAudioElement {
       }
     });
     sharedAudio.addEventListener("play", () => {
-      if (suppressAutomaticMusic && !userPinnedPlayback) {
+      if (conversationMusicHold || (suppressAutomaticMusic && !userPinnedPlayback)) {
         try {
           sharedAudio?.pause();
         } catch {
@@ -155,6 +157,7 @@ function cancelPendingHandoff() {
 
 /** Start playback in the same pointer/click turn — required on iOS. */
 function playFromUserGesture(src: string, playerId: string): void {
+  conversationMusicHold = false;
   cancelPendingHandoff();
   const generation = ++playGeneration;
   lastUserPlayAt = Date.now();
@@ -405,6 +408,7 @@ async function playSrc(
 ): Promise<boolean> {
   const generation = ++playGeneration;
   const audio = getSharedAudio();
+  if (conversationMusicHold && !opts?.fromUser) return false;
   const abs = absoluteSrc(src);
 
   // Don't let a scroll-handoff race steal a track the user just chose.
@@ -572,6 +576,7 @@ async function playForCurrentScrollPosition(
   fromUserGesture = false,
 ): Promise<boolean> {
   if (typeof window === "undefined") return false;
+  if (conversationMusicHold && !fromUserGesture) return false;
   if (suppressAutomaticMusic && !fromUserGesture) return false;
   if (anyPlaying() || holdHandoffUntilScroll) return false;
 
@@ -670,7 +675,7 @@ function scheduleInitialAutoplayBurst() {
 }
 
 async function runHandoff() {
-  if (suppressAutomaticMusic) return;
+  if (conversationMusicHold || suppressAutomaticMusic) return;
   if (!scrollHandoffEnabled || holdHandoffUntilScroll) return;
 
   // No lyric widgets on this page (e.g. blog post) — keep whatever is playing.
@@ -679,15 +684,25 @@ async function runHandoff() {
   const audio = getSharedAudio();
   const playing = anyPlaying();
 
-  // User chose a track — never swap/restart it while scrolling (iPhone glitch).
+  // Keep the song the visitor just pressed until a later one reaches the line.
+  // Releasing the pin on every scroll restart or swapped the track on iPhone.
   if (userPinnedPlayback) {
-    if (playing && audio.src) {
-      const matching = [...players.values()].find((p) =>
-        sameSrc(p.src, audio.src),
-      );
-      if (matching) activePlayerId = matching.id;
+    const atLine = pickAtHandoffLine();
+    const pinned = [...players.values()].find(
+      (p) => audio.src && sameSrc(p.src, audio.src),
+    );
+    const pinnedTop = pinned ? pinned.root.getBoundingClientRect().top + window.scrollY : 0;
+    const nextTop = atLine ? atLine.root.getBoundingClientRect().top + window.scrollY : 0;
+    const laterSong =
+      Boolean(atLine && pinned && playing) &&
+      !sameSrc(atLine!.src, pinned!.src) &&
+      nextTop > pinnedTop + 40;
+
+    if (!laterSong) {
+      if (pinned) activePlayerId = pinned.id;
+      return;
     }
-    return;
+    userPinnedPlayback = false;
   }
 
   const runId = ++handoffRunId;
@@ -932,7 +947,7 @@ function ensureResumeGestureListening() {
   resumeGestureListening = true;
 
   const resumeOnGesture = (e: Event) => {
-    if (anyPlaying()) return;
+    if (conversationMusicHold || anyPlaying()) return;
     if (isLyricPlayerTarget(e.target)) return;
     tryPlayFromGesturePreferResume();
   };
@@ -948,7 +963,7 @@ function ensureResumeGestureListening() {
 }
 
 function onPageVisibleAgain() {
-  if (suppressAutomaticMusic) return;
+  if (conversationMusicHold || suppressAutomaticMusic) return;
   ensureResumeGestureListening();
   ensureGestureListening();
   snapshotForResume();
@@ -1105,16 +1120,24 @@ let handoffBeforeChatOverlay = true;
 /** Force-pause site music without changing the chat pause refcount. */
 export function ensureMusicPausedForChat() {
   if (typeof window === "undefined") return;
-  const audio = getSharedAudio();
-  scrollHandoffEnabled = false;
-  holdHandoffUntilScroll = false;
+  conversationMusicHold = true;
   playGeneration += 1;
-  handoffRunId += 1;
+  cancelPendingHandoff();
+  clearInitialAutoplayTimers();
+  clearScrollEndBurstTimers();
+  routePersistPlaying = false;
+  resumeAfterBackground = false;
+  userPinnedPlayback = false;
+  holdHandoffUntilScroll = false;
+  scrollHandoffEnabled = false;
+  clearResumeSnapshot();
+  const audio = getSharedAudio();
   try {
     audio.pause();
   } catch {
     /* ignore */
   }
+  notifyPlayState(false);
 }
 
 /** Pause site music while the Henk chatbot is open (mobile + desktop). */
@@ -1157,7 +1180,7 @@ export function resumeMusicAfterChat() {
 
   scrollHandoffEnabled = handoffBeforeChatOverlay;
 
-  if (suppressAutomaticMusic) {
+  if (conversationMusicHold || suppressAutomaticMusic) {
     playingBeforeChatOverlay = false;
     return;
   }
@@ -1242,6 +1265,7 @@ export function SyncedLyricPlayer({
       setTime(audio.currentTime);
       routePersistPlaying = true;
     } else if (
+      !conversationMusicHold &&
       !suppressAutomaticMusic &&
       shouldAttemptResume() &&
       sameSrc(audio.src || "", audioSrc) &&
