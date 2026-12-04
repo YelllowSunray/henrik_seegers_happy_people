@@ -2,9 +2,7 @@ import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
 import { SiteHeader } from "@/components/site-header";
 import { Section } from "@/components/section";
-import { MembershipStory } from "@/components/membership-story";
 import { DonateSection } from "@/components/donate-section";
-import { SpeedGallery } from "@/components/speed-gallery";
 import { LightboxImage } from "@/components/lightbox-image";
 import { MeetingStory } from "@/components/meeting-story";
 import { MicrochipPlayer } from "@/components/microchip-player";
@@ -29,7 +27,6 @@ export async function HomePageClassic({ locale }: { locale: Locale }) {
   const tNav = await getTranslations("hero");
   const tMsg = await getTranslations("message");
   const tAbout = await getTranslations("about");
-  const tMem = await getTranslations("membership");
 
   const [events, homepageCms] = await Promise.all([
     fetchEvents(),
@@ -60,14 +57,6 @@ export async function HomePageClassic({ locale }: { locale: Locale }) {
     ),
     readMore: cmsText(cms?.about.readMore, tAbout("readMore")),
   };
-  const paradisePrompt = cmsText(
-    cms?.membership.paradisePrompt,
-    tMem("paradisePrompt"),
-  );
-  const paradiseNote = cmsText(
-    cms?.membership.paradiseNote,
-    tMem("paradiseNote"),
-  );
 
   return (
     <>
@@ -206,43 +195,6 @@ export async function HomePageClassic({ locale }: { locale: Locale }) {
           variant="full"
           cms={cms?.seminars}
         />
-      </Section>
-
-      <Section tone="default" id="membership">
-        <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-14">
-          <div>
-            <MembershipStory
-              titleAs="h2"
-              titleId="membership-title"
-              cms={cms?.membership}
-            />
-            <div className="mt-10 w-full max-w-[41rem]">
-              <CmsField
-                path="membership.paradisePrompt"
-                value={paradisePrompt}
-                as="p"
-                className="reading-copy reading-copy-ink mb-4"
-              />
-              <SyncedLyricPlayer
-                audioSrc="/audio/pocketful-of-sunshine-v1.mp3"
-                lrcSrc="/audio/pocketful-of-sunshine.lrc"
-                title="Pocketful of Sunshine"
-                artist="Natasha Bedingfield"
-                tone="page"
-                handoffAnchorId="membership-title"
-              />
-              <CmsField
-                path="membership.paradiseNote"
-                value={paradiseNote}
-                as="p"
-                className="reading-copy mt-4 italic"
-              />
-            </div>
-          </div>
-          <div className="lg:sticky lg:top-28">
-            <SpeedGallery />
-          </div>
-        </div>
       </Section>
 
       <Section tone="deep">

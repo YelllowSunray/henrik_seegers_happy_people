@@ -11,22 +11,17 @@ import {
   type ReadingPin,
 } from "@/lib/reading-pin";
 import { useCmsOptional } from "@/components/cms/cms-provider";
-import { LanguageSwitcher } from "@/components/language-switcher";
 import { HeaderBackButton } from "@/components/smart-back-button";
 import { SeminarPromoBar } from "@/components/seminar-promo";
 
 const navKeys = [
-  ["videoBell", "/video-bell"],
   ["seminars", "/seminars"],
-  ["vlogs", "/vlogs"],
-  ["blog", "/blog"],
-  ["community", "/community"],
   ["admin", "/admin"],
 ] as const;
 
 export function SiteHeader({ variant = "hero" }: { variant?: "hero" | "solid" }) {
   const t = useTranslations("nav");
-  const { user, isMember, previewMode, signOut, loading, enterAdmin } = useAuth();
+  const { user, isMember, signOut, loading, enterAdmin } = useAuth();
   const cms = useCmsOptional();
   const cmsMode = Boolean(cms?.enabled);
   const onHero = variant === "hero";
@@ -37,7 +32,6 @@ export function SiteHeader({ variant = "hero" }: { variant?: "hero" | "solid" })
   const headerRef = useRef<HTMLElement>(null);
   const heldPin = useRef<ReadingPin | null>(null);
   const openingAdmin = useRef(false);
-  const showJoin = !isMember && !cmsMode;
 
   // Same chrome for visitors and admin. Desktop: translucent at the top of
   // a hero, solid black after scroll. Mobile already uses this pattern.
@@ -189,39 +183,20 @@ export function SiteHeader({ variant = "hero" }: { variant?: "hero" | "solid" })
               )}
             </nav>
 
-            <div className="flex flex-col gap-3 border-t border-white/15 px-5 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
-              {!cmsMode &&
-                !loading &&
-                (user ? (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setMenuOpen(false);
-                      void signOut();
-                    }}
-                    className="rounded-full border border-white/35 px-4 py-3 text-center text-base font-medium text-white"
-                  >
-                    {t("signOut")}
-                  </button>
-                ) : previewMode === "member" ? null : (
-                  <Link
-                    href="/auth"
-                    className="rounded-full border border-white/35 px-4 py-3 text-center text-base font-medium text-white"
-                    onClick={() => setMenuOpen(false)}
-                  >
-                    {t("signIn")}
-                  </Link>
-                ))}
-              {showJoin && (
-                <Link
-                  href="/join?next=/members/onboarding"
-                  className="rounded-full bg-accent px-4 py-3 text-center text-base font-semibold text-white"
-                  onClick={() => setMenuOpen(false)}
+            {!cmsMode && !loading && user ? (
+              <div className="flex flex-col gap-3 border-t border-white/15 px-5 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMenuOpen(false);
+                    void signOut();
+                  }}
+                  className="rounded-full border border-white/35 px-4 py-3 text-center text-base font-medium text-white"
                 >
-                  {t("join")}
-                </Link>
-              )}
-            </div>
+                  {t("signOut")}
+                </button>
+              </div>
+            ) : null}
           </div>,
           document.body,
         )
@@ -287,37 +262,15 @@ export function SiteHeader({ variant = "hero" }: { variant?: "hero" | "solid" })
               </span>
             )}
 
-            {!cmsMode && (
-              <LanguageSwitcher variant={darkChrome ? "hero" : "solid"} />
-            )}
-
-            {!cmsMode &&
-              !loading &&
-              (user ? (
-                <button
-                  type="button"
-                  onClick={() => void signOut()}
-                  className={`hidden text-sm font-medium transition lg:inline ${linkTone}`}
-                >
-                  {t("signOut")}
-                </button>
-              ) : previewMode === "member" ? null : (
-                <Link
-                  href="/auth"
-                  className={`hidden text-sm font-medium transition lg:inline ${linkTone}`}
-                >
-                  {t("signIn")}
-                </Link>
-              ))}
-
-            {showJoin && (
-              <Link
-                href="/join?next=/members/onboarding"
-                className="hidden rounded-full bg-accent px-3.5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-accent-soft sm:inline-flex"
+            {!cmsMode && !loading && user ? (
+              <button
+                type="button"
+                onClick={() => void signOut()}
+                className={`hidden text-sm font-medium transition lg:inline ${linkTone}`}
               >
-                {t("join")}
-              </Link>
-            )}
+                {t("signOut")}
+              </button>
+            ) : null}
 
             <Link
               href="/admin"
