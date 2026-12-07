@@ -8,6 +8,7 @@ import { MeetingStory } from "@/components/meeting-story";
 import { MicrochipPlayer } from "@/components/microchip-player";
 import { SeminarStory } from "@/components/seminar-story";
 import { HeroVideo } from "@/components/hero-video";
+import { SpeedGallery } from "@/components/speed-gallery";
 import { SpiritsPlayer } from "@/components/spirits-player";
 import { SyncedLyricPlayer } from "@/components/synced-lyric-player";
 import { CmsField, CmsParagraphs } from "@/components/cms/cms-field";
@@ -201,6 +202,12 @@ export async function HomePageClassic({ locale }: { locale: Locale }) {
         <Suspense fallback={null}>
           <DonateSection copy={cms?.donate} />
         </Suspense>
+      </Section>
+
+      <Section tone="default">
+        <div className="mx-auto w-full max-w-md">
+          <SpeedGallery />
+        </div>
       </Section>
     </>
   );
