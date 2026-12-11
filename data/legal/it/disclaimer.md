@@ -1,29 +1,29 @@
-# Disclaimer
+# Avvertenza
 
-*Bozza – ultimo aggiornamento: [data]*
+*Ultimo aggiornamento: 11 dicembre 2026*
 
-Questo sito (https://henrikseegersspiritualclub.vercel.app, di seguito: "il sito") è gestito da Hendrik Seegers, che opera con il nome [nome commerciale], ditta individuale, iscritta alla Camera di commercio (Kamer van Koophandel) con il numero [numero KVK], con sede in [indirizzo], e-mail: [e-mail].
+Questo sito (https://henrikseegersspiritualclub.vercel.app, di seguito «il sito») è gestito da Hendrik Seegers, che opera con il nome [nome commerciale], ditta individuale, iscritta alla Camera di commercio con il numero [numero KVK], con sede in [indirizzo], e-mail: info@reuniteagain.com.
+
+## Che cos'è il sito
+Il sito mostra racconti, canzoni, video e foto, informazioni sui seminari, una pagina per una donazione volontaria e Chat con Henk. Non c'è un'iscrizione, una community, un'offerta di vlog o blog e non c'è un'area riservata ai membri.
 
 ## Nessun consiglio medico, psicologico o professionale
-I contenuti di questo sito — tra cui blog, vlog, seminari, messaggi, citazioni, messaggi personali e le risposte di "Chatta con Henk" — sono di natura spirituale e ispiratrice. Questi contenuti **non sono un consiglio medico, psicologico, terapeutico, giuridico o finanziario** e non sostituiscono una cura da parte di un medico, di uno psicologo o di un altro operatore sanitario. Non interrompere mai una cura o un farmaco sulla base dei contenuti di questo sito. Se hai disturbi fisici o psichici, contatta il tuo medico. Se pensi al suicidio, chiama il 113 (0800-0113) o, in caso di emergenza, il 112.
+Il contenuto è spirituale e di ispirazione. **Non è un consiglio medico, psicologico, terapeutico, giuridico o finanziario** e non sostituisce l'aiuto di un medico o di un altro operatore. Non interrompere mai una cura o un farmaco sulla base di questo sito. Se hai disturbi fisici o psichici, contatta il tuo medico. Se pensi al suicidio, chiama il 113 (0800-0113) o, in emergenza, il 112.
 
-## "Chatta con Henk" (IA)
-"Chatta con Henk" è una chat automatica basata sull'intelligenza artificiale (IA). Le risposte sono generate da un computer nello stile di Henk e **non sono scritte o controllate personalmente da Hendrik Seegers**. Le risposte possono essere inesatte o incomplete. Se vuoi una risposta personale di Henk, usa la posta dei membri o il modulo di contatto.
+## Chat con Henk
+Chat con Henk è una chat automatica. Le risposte le produce un computer e **non sono scritte o controllate personalmente da Hendrik Seegers**. Possono essere inesatte o incomplete.
 
 ## Esattezza delle informazioni
-Facciamo del nostro meglio per mantenere le informazioni del sito corrette e aggiornate, ma non possiamo garantire che siano sempre complete, esatte o attuali. Dai contenuti non si possono trarre diritti.
+Facciamo del nostro meglio per tenere le informazioni esatte e aggiornate, ma non possiamo garantirlo. Dal contenuto non si possono trarre diritti. Vale anche per data, luogo e prezzo di un seminario finché la pagina dice che non sono ancora fissi.
 
 ## Responsabilità
-L'uso del sito e dei contenuti è a tuo rischio. Non siamo responsabili dei danni che derivano dall'uso del sito (e delle informazioni che contiene), salvo dolo o imprudenza consapevole, e nella misura in cui il diritto imperativo (come il diritto dei consumatori) non disponga diversamente.
+L'uso del sito è a tuo rischio. Non siamo responsabili del danno derivante dall'uso del sito o della chat, salvo dolo o imprudenza deliberata, e per quanto il diritto imperativo non disponga altrimenti.
 
-## Contributi degli utenti
-I messaggi nella community (forum) e gli altri contributi degli utenti esprimono l'opinione di chi li scrive, non quella di Hendrik Seegers. Possiamo rimuovere i contributi contrari alla legge o alle nostre condizioni.
-
-## Link ad altri siti
-Il sito può contenere link a siti di terzi (come Zoom, Stripe o YouTube). Non siamo responsabili dei contenuti o dell'informativa sulla privacy di quei siti.
+## Collegamenti ad altri siti
+Il sito può rimandare a siti di terzi, come YouTube o Stripe. Non siamo responsabili del contenuto o dell'informativa sulla privacy di quei siti.
 
 ## Proprietà intellettuale
-Tutti i testi, i video, l'audio, le immagini e gli altri contenuti del sito appartengono a Hendrik Seegers o ai suoi licenzianti, salvo diversa indicazione. Senza previo consenso scritto non puoi copiarli, diffonderli o renderli pubblici, salvo per un uso personale e non commerciale. I testi delle canzoni e la musica di terzi restano di proprietà dei rispettivi titolari.
+Testi, video, audio e immagini appartengono a Hendrik Seegers o ai suoi licenzianti, salvo diversa indicazione. Senza autorizzazione scritta non puoi copiarli o diffonderli, salvo l'uso personale e non commerciale. Canzoni e testi di terzi restano dei titolari dei diritti.
 
 ## Contatto
-Domande su questo disclaimer? Scrivi a [e-mail].
+Domande su questa avvertenza? Scrivi a info@reuniteagain.com.

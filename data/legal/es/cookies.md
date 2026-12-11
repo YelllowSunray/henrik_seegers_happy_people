@@ -1,30 +1,29 @@
 # Política de cookies
 
-*Borrador – última actualización: [fecha]*
+*Última actualización: 11 de diciembre de 2026*
 
-Este sitio (https://henrikseegersspiritualclub.vercel.app) de Hendrik Seegers ([nombre comercial], número KVK [número KVK], [dirección], [correo]) usa cookies y técnicas similares (como local storage y session storage). Abajo lees cuáles y por qué.
+Este sitio (https://henrikseegersspiritualclub.vercel.app) de Hendrik Seegers ([nombre comercial], número KVK [número KVK], [dirección], info@reuniteagain.com) usa unas pocas cookies y técnicas similares. No hace falta una cuenta para ver el sitio.
 
 ## ¿Qué son las cookies?
-Las cookies son pequeños archivos que guarda tu navegador. Técnicas similares como *local storage*, *session storage* e *IndexedDB* también guardan datos en tu navegador.
+Las cookies son archivos pequeños que guarda tu navegador. El *session storage* guarda datos en el navegador hasta que cierras la pestaña.
 
 ## ¿Qué cookies usamos?
 
-### Cookies funcionales (necesarias) – no hace falta consentimiento
+### Funcionales – sin consentimiento
 | Nombre / técnica | Proveedor | Fin | Conservación |
 |---|---|---|---|
-| Preferencia de idioma (`NEXT_LOCALE`) [comprobar] | Este sitio | Recordar el idioma elegido | [plazo] |
-| Firebase Authentication (IndexedDB/local storage) | Google Firebase | Mantenerte conectado | Hasta que cierres sesión |
-| Memoria de navegación (session storage) | Este sitio | Recordar tu posición de desplazamiento al volver | Hasta que cierres la pestaña |
-| Cookies de Stripe (entre otras `__stripe_mid`, `__stripe_sid`) | Stripe | Pago seguro y prevención del fraude al pagar | Hasta 1 año / 30 minutos |
+| Idioma (`NEXT_LOCALE`) | Este sitio | Recordar que el sitio abre en neerlandés | 1 año |
+| Navegación y música (session storage) | Este sitio | Recordar tu lugar en la página y si sonaba una canción para que pueda seguir cuando vuelvas | Hasta que cierras la pestaña |
+| Stripe (`__stripe_mid`, `__stripe_sid` y cookies similares) | Stripe | Solo si pagas un donativo o una entrada: completar el pago y prevenir el fraude | Hasta 1 año / 30 minutos |
 
-### Cookies analíticas y de marketing
-Ahora mismo **no** usamos cookies analíticas, de seguimiento ni publicitarias (como Google Analytics o el píxel de Facebook). Si lo hacemos en el futuro, pediremos primero tu consentimiento mediante un aviso de cookies y actualizaremos esta política.
+### Cookies de analítica y marketing
+No usamos **ninguna** cookie de analítica, de seguimiento ni de publicidad. Ni Google Analytics ni Facebook Pixel.
 
-### Contenido incrustado de terceros
-Si abres un servicio externo (como una reunión de Zoom o un vídeo incrustado de un tercero [p. ej. YouTube – comprobar]), esa parte puede colocar sus propias cookies. Entonces se aplica su política de cookies.
+### Sitios de terceros
+Si sigues un enlace a una canción en YouTube u otro sitio, ese sitio puede colocar sus propias cookies. Se aplica su política. Eso ocurre solo cuando abres el enlace.
 
-## Gestionar o borrar cookies
-Siempre puedes borrar o bloquear las cookies y los datos guardados en los ajustes de tu navegador. Ojo: si bloqueas las cookies funcionales, partes como entrar o pagar pueden dejar de funcionar.
+## Gestionar las cookies
+Puedes borrar o bloquear las cookies y el session storage en tu navegador. Si bloqueas las cookies de Stripe, el pago puede fallar. El resto del sitio sigue siendo legible.
 
 ## Más información
-Lee también nuestra [declaración de privacidad](./privacyverklaring). ¿Preguntas? Escribe a [correo].
+Lee también la [declaración de privacidad](./privacyverklaring). ¿Preguntas? Escribe a info@reuniteagain.com.

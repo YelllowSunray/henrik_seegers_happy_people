@@ -13,6 +13,8 @@ import {
 
 export function DonateSection({
   copy,
+  titleAs = "h2",
+  returnPath = "/",
 }: {
   copy?: {
     eyebrow?: string;
@@ -22,6 +24,8 @@ export function DonateSection({
     asideQuote?: string;
     asideCredit?: string;
   };
+  titleAs?: "h1" | "h2";
+  returnPath?: string;
 }) {
   const t = useTranslations("donate");
   const locale = useLocale();
@@ -57,7 +61,7 @@ export function DonateSection({
         body: JSON.stringify({
           amountCents: Math.round(amountEur * 100),
           locale,
-          returnPath: "/",
+          returnPath,
         }),
       });
       const data = (await res.json()) as { url?: string; error?: string };
@@ -97,7 +101,7 @@ export function DonateSection({
         <CmsField
           path="donate.title"
           value={title}
-          as="h2"
+          as={titleAs}
           className="font-display mt-3 text-3xl leading-tight text-ink md:text-5xl"
         />
         <CmsField

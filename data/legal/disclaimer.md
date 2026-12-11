@@ -1,29 +1,29 @@
 # Disclaimer
 
-*Concept – laatst bijgewerkt: [datum]*
+*Laatst bijgewerkt: 11 december 2026*
 
-Deze website (https://henrikseegersspiritualclub.vercel.app, hierna: "de website") wordt beheerd door Hendrik Seegers, handelend onder de naam [handelsnaam], eenmanszaak, ingeschreven bij de Kamer van Koophandel onder nummer [KVK-nummer], gevestigd aan [adres], e-mail: [e-mail].
+Deze website (https://henrikseegersspiritualclub.vercel.app, hierna: "de website") wordt beheerd door Hendrik Seegers, handelend onder de naam [handelsnaam], eenmanszaak, ingeschreven bij de Kamer van Koophandel onder nummer [KVK-nummer], gevestigd aan [adres], e-mail: info@reuniteagain.com.
+
+## Wat de website is
+De website toont verhalen, liedjes, video's en foto's, informatie over seminars, een pagina om vrijwillig te doneren, en Chat met Henk. Er is geen lidmaatschap, community, vlog- of blogaanbod en geen besloten ledengedeelte.
 
 ## Geen medisch, psychologisch of professioneel advies
-De inhoud van deze website – waaronder blogs, vlogs, seminars, boodschappen, quotes, persoonlijke berichten en de antwoorden van "Vraag het Henk" – is spiritueel en inspirerend van aard. Deze inhoud is **geen medisch, psychologisch, therapeutisch, juridisch of financieel advies** en is geen vervanging voor een behandeling door een arts, psycholoog of andere zorgverlener. Stop nooit met een behandeling of medicatie op basis van inhoud van deze website. Heb je lichamelijke of psychische klachten, neem dan contact op met je huisarts. Denk je aan zelfdoding, bel dan 113 (0800-0113) of in een noodsituatie 112.
+De inhoud is spiritueel en inspirerend van aard. Zij is **geen medisch, psychologisch, therapeutisch, juridisch of financieel advies** en geen vervanging voor hulp van een arts of andere zorgverlener. Stop nooit met een behandeling of medicatie op basis van deze website. Heb je lichamelijke of psychische klachten, neem dan contact op met je huisarts. Denk je aan zelfdoding, bel dan 113 (0800-0113) of in een noodsituatie 112.
 
-## "Vraag het Henk" (AI)
-"Vraag het Henk" is een geautomatiseerde chatfunctie op basis van kunstmatige intelligentie (AI). De antwoorden worden door een computer gegenereerd in de stijl van Henk en zijn **niet persoonlijk door Hendrik Seegers geschreven of gecontroleerd**. Antwoorden kunnen onjuist of onvolledig zijn. Wil je een persoonlijk antwoord van Henk, gebruik dan de inbox voor leden of het contactformulier.
+## Chat met Henk
+Chat met Henk is een geautomatiseerde chat. De antwoorden worden door een computer gemaakt en zijn **niet persoonlijk door Hendrik Seegers geschreven of gecontroleerd**. Antwoorden kunnen onjuist of onvolledig zijn.
 
 ## Juistheid van informatie
-Wij doen ons best de informatie op de website juist en actueel te houden, maar kunnen niet garanderen dat deze altijd volledig, juist of actueel is. Aan de inhoud kunnen geen rechten worden ontleend.
+Wij doen ons best de informatie juist en actueel te houden, maar kunnen dat niet garanderen. Aan de inhoud kunnen geen rechten worden ontleend. Dat geldt ook voor de datum, plaats en prijs van een seminar zolang de pagina zegt dat die nog niet vaststaan.
 
 ## Aansprakelijkheid
-Gebruik van de website en de inhoud is voor eigen risico. Wij zijn niet aansprakelijk voor schade die voortvloeit uit het gebruik van (informatie op) de website, behalve bij opzet of bewuste roekeloosheid, en voor zover dwingend recht (zoals consumentenrecht) niet anders bepaalt.
-
-## Bijdragen van gebruikers
-Berichten in de community (forum) en andere bijdragen van gebruikers geven de mening van de schrijver weer, niet die van Hendrik Seegers. Wij kunnen bijdragen die in strijd zijn met de wet of onze voorwaarden verwijderen.
+Gebruik van de website is voor eigen risico. Wij zijn niet aansprakelijk voor schade door het gebruik van de website of de chat, behalve bij opzet of bewuste roekeloosheid, en voor zover dwingend recht niet anders bepaalt.
 
 ## Links naar andere websites
-De website kan links bevatten naar websites van derden (zoals Zoom, Stripe of YouTube). Wij zijn niet verantwoordelijk voor de inhoud of het privacybeleid van die websites.
+De website kan verwijzen naar sites van derden, zoals YouTube of Stripe. Wij zijn niet verantwoordelijk voor de inhoud of het privacybeleid van die sites.
 
 ## Intellectueel eigendom
-Alle teksten, video's, audio, afbeeldingen en andere inhoud op de website zijn eigendom van Hendrik Seegers of zijn licentiegevers, tenzij anders vermeld. Zonder voorafgaande schriftelijke toestemming mag je deze niet kopiëren, verspreiden of openbaar maken, behalve voor persoonlijk, niet-commercieel gebruik. Songteksten en muziek van derden blijven eigendom van de betreffende rechthebbenden.
+Teksten, video's, audio en afbeeldingen zijn eigendom van Hendrik Seegers of zijn licentiegevers, tenzij anders vermeld. Zonder schriftelijke toestemming mag je die niet kopiëren of verspreiden, behalve voor persoonlijk, niet-commercieel gebruik. Liedjes en songteksten van derden blijven van de rechthebbenden.
 
 ## Contact
-Vragen over deze disclaimer? Mail naar [e-mail].
+Vragen over deze disclaimer? Mail naar info@reuniteagain.com.

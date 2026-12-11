@@ -1,29 +1,29 @@
 # Avertissement
 
-*Brouillon – dernière mise à jour : [date]*
+*Dernière mise à jour : 11 décembre 2026*
 
-Ce site (https://henrikseegersspiritualclub.vercel.app, ci-après « le site ») est géré par Hendrik Seegers, agissant sous le nom [nom commercial], entreprise individuelle, inscrite à la Chambre de commerce sous le numéro [numéro KVK], établie à [adresse], e-mail : [e-mail].
+Ce site (https://henrikseegersspiritualclub.vercel.app, ci-après « le site ») est géré par Hendrik Seegers, agissant sous le nom [nom commercial], entreprise individuelle, inscrite à la Chambre de commerce sous le numéro [numéro KVK], établie à [adresse], e-mail : info@reuniteagain.com.
 
-## Aucun conseil médical, psychologique ou professionnel
-Le contenu de ce site — blogs, vlogs, séminaires, messages, citations, notes personnelles et les réponses de « Demande à Henk » — est de nature spirituelle et inspirante. Ce contenu **n'est pas un conseil médical, psychologique, thérapeutique, juridique ou financier** et ne remplace pas un traitement par un médecin, un psychologue ou un autre soignant. N'arrête jamais un traitement ou un médicament sur la base du contenu de ce site. En cas de plaintes physiques ou psychiques, contacte ton médecin. Si tu penses au suicide, appelle le 113 (0800-0113) ou, en urgence, le 112.
+## Ce qu'est le site
+Le site montre des récits, des chansons, des vidéos et des photos, des informations sur les séminaires, une page pour un don volontaire et Chat avec Henk. Il n'y a pas d'adhésion, pas de communauté, pas d'offre de vlogs ou de blogs et pas d'espace membres fermé.
 
-## « Demande à Henk » (IA)
-« Demande à Henk » est un chat automatisé fondé sur l'intelligence artificielle (IA). Les réponses sont produites par un ordinateur dans le style de Henk et **ne sont pas écrites ni vérifiées personnellement par Hendrik Seegers**. Elles peuvent être inexactes ou incomplètes. Pour une réponse personnelle de Henk, utilise la boîte des membres ou le formulaire de contact.
+## Pas de conseil médical, psychologique ou professionnel
+Le contenu est spirituel et inspirant. Ce n'est **pas un conseil médical, psychologique, thérapeutique, juridique ou financier** et cela ne remplace pas l'aide d'un médecin ou d'un autre soignant. N'arrête jamais un traitement ou un médicament à cause de ce site. En cas de plaintes physiques ou psychiques, contacte ton médecin. Si tu penses au suicide, appelle le 113 (0800-0113) ou, en urgence, le 112.
+
+## Chat avec Henk
+Chat avec Henk est un chat automatisé. Les réponses sont produites par un ordinateur et **ne sont pas écrites ni vérifiées personnellement par Hendrik Seegers**. Elles peuvent être inexactes ou incomplètes.
 
 ## Exactitude des informations
-Nous faisons de notre mieux pour garder les informations justes et à jour, mais nous ne pouvons pas garantir qu'elles sont toujours complètes, justes ou actuelles. Aucun droit ne peut être tiré du contenu.
+Nous faisons de notre mieux pour garder les informations exactes et à jour, mais nous ne pouvons pas le garantir. Aucun droit ne peut être tiré du contenu. Cela vaut aussi pour la date, le lieu et le prix d'un séminaire tant que la page dit qu'ils ne sont pas encore fixés.
 
 ## Responsabilité
-L'usage du site et du contenu se fait à tes risques. Nous ne sommes pas responsables du dommage né de l'usage du site ou de ses informations, sauf en cas de dol ou d'imprudence consciente, et dans la mesure où le droit impératif (comme le droit de la consommation) n'en dispose pas autrement.
-
-## Contributions des utilisateurs
-Les messages dans la communauté (forum) et les autres contributions expriment l'avis de leur auteur, pas celui de Hendrik Seegers. Nous pouvons retirer les contributions contraires à la loi ou à nos conditions.
+L'usage du site est à tes risques. Nous ne sommes pas responsables du dommage dû à l'usage du site ou du chat, sauf dol ou imprudence délibérée, et dans la mesure où le droit impératif n'en dispose pas autrement.
 
 ## Liens vers d'autres sites
-Le site peut contenir des liens vers des sites tiers (comme Zoom, Stripe ou YouTube). Nous ne sommes pas responsables du contenu ni de la politique de confidentialité de ces sites.
+Le site peut renvoyer vers des sites tiers, comme YouTube ou Stripe. Nous ne sommes pas responsables du contenu ou de la politique de confidentialité de ces sites.
 
 ## Propriété intellectuelle
-Tous les textes, vidéos, audios, images et autres contenus du site appartiennent à Hendrik Seegers ou à ses concédants, sauf mention contraire. Sans autorisation écrite préalable, tu ne peux pas les copier, les diffuser ou les publier, sauf pour un usage personnel et non commercial. Les paroles et la musique de tiers restent la propriété de leurs ayants droit.
+Les textes, vidéos, audio et images appartiennent à Hendrik Seegers ou à ses concédants, sauf mention contraire. Sans autorisation écrite tu ne peux pas les copier ou les diffuser, sauf pour un usage personnel et non commercial. Les chansons et paroles de tiers restent aux ayants droit.
 
 ## Contact
-Des questions sur cet avertissement ? Écris à [e-mail].
+Questions sur cet avertissement ? Écris à info@reuniteagain.com.

@@ -16,6 +16,7 @@ import { SeminarPromoBar } from "@/components/seminar-promo";
 
 const navKeys = [
   ["seminars", "/seminars"],
+  ["donations", "/donaties"],
   ["admin", "/admin"],
 ] as const;
 
@@ -272,18 +273,6 @@ export function SiteHeader({ variant = "hero" }: { variant?: "hero" | "solid" })
               </button>
             ) : null}
 
-            <Link
-              href="/admin"
-              onPointerDown={onAdminPointerDown}
-              onClick={onAdminClick}
-              className={`inline-flex min-h-11 items-center rounded-full px-3.5 text-sm font-semibold lg:hidden ${
-                darkChrome
-                  ? "bg-white text-ink"
-                  : "bg-accent text-white"
-              }`}
-            >
-              {t("admin")}
-            </Link>
             <button
               type="button"
               className={`inline-flex h-10 w-10 items-center justify-center rounded-full border lg:hidden ${

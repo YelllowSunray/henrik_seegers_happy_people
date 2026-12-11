@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { CmsField } from "@/components/cms/cms-field";
-import { FACEBOOK_HREF } from "@/lib/contact";
+import { CONTACT_EMAIL, FACEBOOK_HREF } from "@/lib/contact";
 import { cmsText } from "@/lib/homepage-content";
 import { fetchHomepageCmsForLocale } from "@/lib/homepage-content.server";
 
@@ -46,6 +46,9 @@ export async function SiteFooter({ locale }: { locale: string }) {
               </Link>
             ))}
           </nav>
+          <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-accent">
+            {CONTACT_EMAIL}
+          </a>
           <a
             href={FACEBOOK_HREF}
             target="_blank"

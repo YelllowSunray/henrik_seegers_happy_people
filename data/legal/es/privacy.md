@@ -1,57 +1,55 @@
 # Declaración de privacidad
 
-*Borrador – última actualización: [fecha]*
+*Última actualización: 11 de diciembre de 2026*
 
-Hendrik Seegers, que actúa bajo el nombre [nombre comercial] (empresa unipersonal, número KVK [número KVK]), [dirección], correo [correo], es el responsable del tratamiento de datos personales a través de https://henrikseegersspiritualclub.vercel.app. Tratamos tus datos conforme al Reglamento General de Protección de Datos (RGPD).
+Hendrik Seegers, que actúa bajo el nombre [nombre comercial] (empresa unipersonal, número KVK [número KVK]), [dirección], correo info@reuniteagain.com, es el responsable del tratamiento de datos personales a través de https://henrikseegersspiritualclub.vercel.app. Tratamos tus datos conforme al Reglamento General de Protección de Datos (RGPD).
 
-¿Preguntas o solicitudes sobre privacidad? Escribe a [correo].
+¿Preguntas o solicitudes sobre privacidad? Escribe a info@reuniteagain.com.
+
+El sitio público no pide una cuenta. Puedes leer las páginas, oír las canciones y hacer un donativo sin iniciar sesión.
 
 ## 1. Qué datos tratamos, por qué y con qué base
 
 | Qué | Qué datos | Fin | Base (RGPD art. 6) | Conservación |
 |---|---|---|---|---|
-| Cuenta | Correo, contraseña (cifrada por Firebase), nombre/nombre visible, en su caso foto de perfil e información de perfil | Entrar, acceso a la zona de miembros y a la comunidad | Ejecución del contrato | Hasta que borres tu cuenta, después [plazo, p. ej. 30 días] en copias de seguridad |
-| Membresía y pagos | Nombre, correo, estado de la suscripción, historial de pagos, ID de cliente de Stripe. Los datos de pago (tarjeta/iDEAL) los trata Stripe; nosotros no los vemos completos | Contratar y gestionar la suscripción, facturación | Ejecución del contrato; obligación legal (conservación fiscal) | Datos financieros 7 años (deber de conservación fiscal) |
-| Entradas de seminario | Nombre, correo, datos de pago vía Stripe, seminario comprado | Entrega de la entrada, acceso al encuentro (de Zoom) | Ejecución del contrato; obligación legal | 7 años (fiscal) |
-| Donativos | Nombre, correo, importe, vía Stripe | Tramitar y administrar tu donativo | Ejecución del contrato; obligación legal | 7 años (fiscal) |
-| Comunidad/foro, vídeos y respuestas | Tus mensajes, respuestas y posibles subidas, con tu nombre y la hora | Mostrar tus aportaciones a otros miembros | Ejecución del contrato | Hasta que las borres o se borre tu cuenta |
-| Bandeja / mensajes personales | Mensajes entre tú y Henk | Contacto personal | Ejecución del contrato | Hasta que se borre tu cuenta [o: como máximo [plazo]] |
-| «Pregúntale a Henk» (IA) | Tus preguntas escritas y, si usas el micrófono, una grabación de voz, las respuestas generadas | Responder a tu pregunta; convertir la voz en texto y leer la respuesta | Consentimiento (tú eliges usar el chat/micrófono) / ejecución del contrato | No conservamos las grabaciones de voz después de la conversión; historial del chat [plazo o: no se conserva] |
-| Contacto | Nombre, correo, mensaje | Responder a tu pregunta | Interés legítimo | [plazo, p. ej. 1 año] después de atenderla |
-| Datos técnicos | Dirección IP, tipo de navegador, hora (registros del servidor de alojamiento) | Seguridad y buen funcionamiento del sitio | Interés legítimo | [plazo] (según el proveedor de alojamiento) |
+| Donativo | Nombre, correo e importe, a través de Stripe. Los datos de tarjeta o iDEAL los trata Stripe; nosotros no los vemos completos | Recibir y registrar tu regalo | Contrato; obligación legal (conservación fiscal) | 7 años |
+| Entrada de seminario, solo si la página ofrece una entrada | Nombre, correo y pago a través de Stripe, y qué seminario compras | Entregar la entrada | Contrato; obligación legal | 7 años |
+| Chat con Henk | El texto que escribes y, si enciendes el micrófono, una grabación de voz, más la respuesta generada | Responder tu pregunta, pasar la voz a texto y leer una respuesta | Consentimiento: abres el chat tú y enciendes el micrófono tú | No conservamos las grabaciones de voz después de convertirlas. El chat en tu pantalla permanece en el navegador hasta que lo cierras |
+| Técnica | Dirección IP, tipo de navegador y hora en los registros del alojamiento | Seguridad y funcionamiento del sitio | Interés legítimo | Según el plazo del alojamiento |
 
-**Datos personales especiales:** los temas espirituales pueden afectar a tus convicciones o a tu salud. No los pedimos. Si los compartes tú (por ejemplo en la comunidad, la bandeja o el chat de IA), lo haces de forma voluntaria; en la comunidad son visibles para otros miembros. Siempre puedes pedir que se borren.
+Ahora no ofrecemos membresía, comunidad, vlogs ni un buzón cerrado. Si queda un pago o una cuenta antigua de una versión anterior del sitio, conservamos los datos financieros el tiempo que exija la obligación fiscal (7 años). La eliminación de una cuenta antigua se pide por correo a info@reuniteagain.com.
 
-**Menores:** el sitio está pensado para personas a partir de [edad mínima] años. No tratamos a sabiendas datos de niños más pequeños sin el consentimiento de un padre o madre.
+**Datos especiales.** No preguntamos por tu salud ni por tus convicciones. Si aun así lo compartes en el chat, lo haces tú. No lo hagas si no quieres.
+
+**Menores.** El sitio no se dirige a menores de 16 años. No tratamos a sabiendas datos de niños más pequeños.
 
 No tomamos decisiones sobre ti basadas solo en un tratamiento automatizado y no vendemos tus datos.
 
-## 2. Con quién compartimos datos (encargados)
-Recurrimos a las siguientes partes. Con ellas hay (o habrá) contratos de encargo:
+## 2. Con quién compartimos datos
+Solo cuando hace falta para la función que usas:
 
-- **Google Firebase** (Google Ireland Ltd./Google LLC) – cuentas (Authentication), base de datos (Firestore) y almacenamiento de archivos (Storage).
-- **Google Cloud Text-to-Speech** – lectura en voz alta de las respuestas de «Pregúntale a Henk».
-- **Groq, Inc.** (EE. UU.) – modelo de lenguaje de IA y voz a texto para «Pregúntale a Henk».
-- **Stripe** (Stripe Payments Europe Ltd.) – pagos, suscripciones y portal del cliente. Para ciertos tratamientos (como la prevención del fraude) Stripe es responsable por sí mismo.
+- **Stripe** (Stripe Payments Europe Ltd.) – donativos y, si se ofrecen, entradas de seminario. Para la prevención del fraude Stripe es responsable por sí mismo.
 - **Vercel Inc.** (EE. UU.) – alojamiento del sitio.
-- **Zoom Video Communications** (EE. UU.) – seminarios y encuentros en línea (si participas).
-- [Otros: servicio de correo, contable – [completar]]
+- **Groq, Inc.** (EE. UU.) – el modelo de lenguaje y la voz a texto de Chat con Henk, solo si usas el chat.
+- **Google Cloud Text-to-Speech** – leer en voz alta una respuesta del chat, solo si lo activas.
 
-También compartimos datos cuando la ley lo exige (por ejemplo con la administración tributaria).
+Una canción puede llevar a YouTube u otro sitio de un tercero. Entonces se aplica la política de privacidad de ese sitio. No enviamos allí tu chat ni tu pago.
+
+También compartimos datos cuando la ley lo exige, por ejemplo con la administración tributaria.
 
 ## 3. Transferencias fuera del EEE
-Algunas partes (como Groq, Vercel, Zoom y Google) pueden tratar datos en Estados Unidos. Esto se hace sobre la base del EU-US Data Privacy Framework (en la medida en que la parte esté certificada) o de las cláusulas contractuales tipo de la Comisión Europea. [Comprobar por proveedor.]
+Vercel, Groq y Google pueden tratar datos en Estados Unidos. Eso se hace sobre la base del Marco de Privacidad de Datos UE-EE. UU., en la medida en que la parte esté adherida, o de las cláusulas contractuales tipo de la Comisión Europea.
 
 ## 4. Seguridad
-Tomamos medidas adecuadas: conexiones cifradas (HTTPS), acceso seguro a través de Firebase, reglas de acceso a la base de datos y acceso limitado de administración. Si adviertes un problema de seguridad, avisa a [correo]. Ante una violación de datos actuamos según el deber de notificación.
+El sitio usa una conexión cifrada (HTTPS). El pago pasa por Stripe. Si ves un problema de seguridad, escribe a info@reuniteagain.com. Ante una violación de datos seguimos el deber de notificación.
 
 ## 5. Tus derechos
-Tienes derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad de tus datos y oposición al tratamiento basado en un interés legítimo. Si diste tu consentimiento, puedes retirarlo siempre. Envía tu solicitud a [correo]; respondemos en el plazo de un mes. Podemos pedirte que acredites tu identidad.
+Tienes derecho de acceso, rectificación, supresión, limitación, portabilidad y oposición al tratamiento basado en el interés legítimo. Puedes retirar el consentimiento del chat cerrándolo y no usando más el micrófono. Envía una solicitud a info@reuniteagain.com. Respondemos en el plazo de un mes y podemos pedirte que acredites tu identidad.
 
-También tienes derecho a presentar una reclamación ante la **Autoridad Neerlandesa de Protección de Datos** (www.autoriteitpersoonsgegevens.nl). Preferimos, por supuesto, oírlo primero de ti.
+Puedes presentar una reclamación ante la **Autoriteit Persoonsgegevens** neerlandesa (www.autoriteitpersoonsgegevens.nl).
 
 ## 6. Cookies
-Consulta nuestra [política de cookies](./cookiebeleid).
+Consulta la [política de cookies](./cookiebeleid).
 
 ## 7. Cambios
-Podemos modificar esta declaración de privacidad. La última versión está siempre en el sitio; si hay cambios importantes, informamos a los miembros por correo.
+La última versión de esta declaración está en el sitio. La adaptamos si el sitio vuelve a pedir otros datos.

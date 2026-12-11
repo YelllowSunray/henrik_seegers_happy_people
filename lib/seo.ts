@@ -87,6 +87,7 @@ export const PUBLIC_ROUTES = [
   "/ontmoeting",
   "/boodschap",
   "/seminars",
+  "/donaties",
   "/blog",
   "/happy-people",
   "/join",

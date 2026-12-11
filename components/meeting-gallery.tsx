@@ -4,9 +4,9 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const IMAGES = [
-  "/images/ontmoeting-1.jpg",
-  "/images/ontmoeting-2.jpg",
-  "/images/ontmoeting-3.jpg",
+  "/images/ontmoeting-reunion-1.jpg",
+  "/images/ontmoeting-reunion-2.jpg",
+  "/images/ontmoeting-reunion-3.jpg",
 ] as const;
 
 /** Slower than Lidmaatschap carousel (1200ms): 4s per image */

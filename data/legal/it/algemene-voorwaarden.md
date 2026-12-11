@@ -1,99 +1,82 @@
-# Condizioni generali Happy People / Spiritual Club
+# Condizioni generali Happy People
 
-*Bozza – ultimo aggiornamento: [data]*
+*Ultimo aggiornamento: 11 dicembre 2026*
 
 ## Articolo 1 – Identità dell'imprenditore
 - Nome: Hendrik Seegers, che opera con il nome [nome commerciale] (ditta individuale)
 - Indirizzo: [indirizzo]
-- E-mail: [e-mail]
+- E-mail: info@reuniteagain.com
 - Telefono: [numero di telefono]
 - Numero KVK: [numero KVK]
-- Partita IVA: [numero IVA]
+- Partita IVA: [partita IVA]
 
 ## Articolo 2 – Definizioni
 - **Imprenditore**: Hendrik Seegers, come indicato all'articolo 1.
-- **Cliente**: ogni persona fisica o giuridica che crea un account, stipula un'adesione, compra un biglietto o fa una donazione.
+- **Sito**: il sito pubblico https://henrikseegersspiritualclub.vercel.app.
+- **Visitatore**: chiunque guardi il sito.
+- **Cliente**: un visitatore che fa una donazione o, se offerto, compra un biglietto per un seminario.
 - **Consumatore**: un cliente che non agisce nell'esercizio di una professione o di un'impresa.
-- **Adesione**: l'abbonamento a pagamento che dà accesso all'area membri del sito.
-- **Contenuti digitali**: dati forniti in forma digitale, come video, registrazioni di seminari, vlog, blog e testi.
-- **Seminario**: un incontro (online o in presenza) per il quale si vende un biglietto.
-- **Diritto di recesso**: la possibilità del consumatore di recedere dal contratto entro il termine di riflessione.
+- **Donazione**: un regalo volontario e unico, senza controprestazione.
+- **Seminario**: un incontro di cui il sito dà informazione. Un biglietto si vende solo se la pagina lo dice.
+- **Contenuto digitale**: i testi, le canzoni, i video e le foto che sono gratis sul sito.
+- **Chat con Henk**: la chat del sito. Le risposte le produce un computer.
 
 ## Articolo 3 – Applicazione
-Queste condizioni valgono per ogni offerta dell'imprenditore e per ogni contratto concluso tramite il sito https://henrikseegersspiritualclub.vercel.app. Prima della conclusione del contratto il testo di queste condizioni è messo a disposizione. Le deroghe valgono solo se sono concordate per iscritto.
+Queste condizioni valgono per l'uso del sito e per ogni donazione o acquisto di biglietto tramite il sito. Il testo è sul sito prima che tu paghi. Una deroga vale solo se è concordata per iscritto.
 
-## Articolo 4 – Account
-1. Per l'adesione e per alcune funzioni (come la community e "Chatta con Henk") ti serve un account. Fornisci dati corretti e tieni segreta la password.
-2. Sei responsabile di tutto ciò che avviene tramite il tuo account. Se sospetti un abuso, segnalalo a [e-mail].
-3. Devi avere almeno [età minima, p. es. 16] anni per creare un account.
-4. Puoi far cancellare il tuo account in qualsiasi momento tramite [e-mail] [o: tramite la tua pagina del profilo]. Un'adesione in corso va disdetta a parte (articolo 7).
+## Articolo 4 – Che cosa offre il sito
+1. Il sito è una pagina pubblica con racconti, canzoni, video e foto, informazioni sui seminari, una donazione volontaria e Chat con Henk.
+2. Il sito non offre ora un'iscrizione, una community, vlog, blog o un'area riservata ai membri. Non serve un account per leggere le pagine pubbliche o fare una donazione.
+3. Il contenuto può cambiare. Quello che c'è sulla pagina quando guardi è l'offerta.
 
-## Articolo 5 – Offerta e prezzi
-1. L'offerta contiene una descrizione chiara di ciò che ricevi. I prezzi sono sul sito e sono in euro, [IVA inclusa/esente].
-2. Tariffe vigenti al momento della stesura: adesione 20 € al mese o 200 € all'anno; biglietto del seminario [prezzo] a persona. Fa fede il prezzo mostrato al momento dell'ordine.
-3. Gli errori manifesti dell'offerta non vincolano l'imprenditore.
+## Articolo 5 – Prezzi
+1. La donazione la scegli tu. Gli importi sulla pagina delle donazioni sono esempi. L'importo che confermi è quello che paghi.
+2. Se viene offerto un biglietto per un seminario, vale il prezzo indicato in quel momento sulla pagina. I prezzi sono in euro.
+3. Un errore evidente di prezzo non vincola l'imprenditore.
 
-## Articolo 6 – Conclusione e pagamento
-1. Il contratto si conclude nel momento in cui completi l'ordine e il pagamento tramite Stripe è andato a buon fine. Ricevi una conferma per e-mail.
-2. I pagamenti passano dal servizio di pagamento Stripe. Al pagamento si applicano anche le condizioni di Stripe.
-3. Con un'adesione autorizzi l'imprenditore (tramite Stripe) ad addebitare l'importo automaticamente a ogni periodo.
+## Articolo 6 – Pagamento
+1. Una donazione o un acquisto di biglietto si perfeziona quando il pagamento Stripe riesce. La conferma arriva tramite Stripe.
+2. Al pagamento si applicano anche le condizioni di Stripe.
+3. Non c'è un abbonamento e non c'è un rinnovo automatico.
 
-## Articolo 7 – Adesione, periodo di prova e disdetta
-1. L'adesione dà accesso ai contenuti dell'area membri, come le registrazioni complete dei seminari, i vlog, i testi per i membri, le citazioni e i messaggi personali. I contenuti possono cambiare o essere integrati nel tempo.
-2. **Periodo di prova:** i nuovi membri ricevono un periodo di prova gratuito di 7 giorni. Se disdici durante il periodo di prova, non paghi nulla. Se non lo fai, dopo il periodo di prova l'adesione diventa automaticamente a pagamento. Ricevi [prima della fine del periodo di prova] un promemoria per e-mail.
-3. **Adesione mensile:** si rinnova tacitamente di mese in mese ed è **disdicibile ogni mese**. La disdetta ha effetto alla fine del periodo di pagamento in corso; fino ad allora conservi l'accesso.
-4. **Adesione annuale:** è conclusa per un anno. Dopo il primo anno si rinnova tacitamente a tempo indeterminato e puoi **disdirla in qualsiasi momento con un preavviso di al massimo un mese** (art. 7:236 del Codice civile olandese). [Scegli: al rinnovo la fatturazione è mensile in proporzione / ricevi un rimborso proporzionale dei mesi restanti.]
-5. Disdire è semplice con il pulsante «Gestisci l'abbonamento» nel tuo account (portale clienti Stripe) o per e-mail a [e-mail]. Ricevi una conferma della disdetta.
-6. Le modifiche di prezzo sono annunciate almeno un mese prima. Se non sei d'accordo con un aumento, puoi disdire alla data in cui entra in vigore il nuovo prezzo.
+## Articolo 7 – Donazioni
+1. Una donazione è un regalo. Non ricevi in cambio un'iscrizione, una registrazione o un'altra controprestazione.
+2. Le donazioni in linea di principio non si rimborsano, salvo un errore evidente. Segnalalo entro 14 giorni a info@reuniteagain.com.
+3. Le donazioni non sono deducibili. L'imprenditore non è un'ANBI.
 
-## Articolo 8 – Diritto di recesso (termine di riflessione)
-1. Come consumatore hai in linea di principio, per un acquisto online, **14 giorni di riflessione** senza indicare motivi. Per un'adesione o per contenuti digitali il termine inizia il giorno in cui il contratto è concluso.
-2. **Contenuti digitali e l'adesione:** il diritto di recesso si estingue non appena inizia la fornitura dei contenuti digitali (come l'accesso all'area membri), **a condizione che** tu abbia (a) acconsentito espressamente in anticipo alla fornitura immediata entro il termine, (b) dichiarato di rinunciare così al diritto di recesso, e (c) che l'imprenditore te lo abbia confermato. Al pagamento te lo chiediamo con una casella. Se non dai questo consenso, l'accesso inizia solo dopo la fine del termine [o: conservi il diritto di recesso e, in caso di recesso, non paghi nulla per il periodo di prova].
-3. **Biglietti dei seminari:** per i biglietti di un seminario in una data determinata (attività del tempo libero in una data determinata) **non c'è diritto di recesso** ai sensi dell'art. 6:230p lettera e del Codice civile olandese. [Politica di annullamento propria facoltativa: annullare fino a [x] giorni prima del seminario con un rimborso del [x] %.] Se un seminario non si svolge per causa dell'imprenditore, ricevi l'intero importo o un'alternativa equivalente a tua scelta.
-4. **Recedere:** se vuoi recedere, comunicalo entro il termine per e-mail a [e-mail] o con il modulo tipo qui sotto. Rimborsiamo entro 14 giorni dalla tua comunicazione, con lo stesso mezzo di pagamento.
-5. Le **donazioni** sono doni volontari senza controprestazione e in linea di principio non sono rimborsate, salvo errore manifesto (comunicalo entro 14 giorni a [e-mail]). Le donazioni non sono deducibili fiscalmente; l'imprenditore non è un'ANBI.
+## Articolo 8 – Seminari
+1. Le informazioni su un seminario (data, luogo, ora) possono ancora cambiare. La pagina lo dice se data o prezzo non sono ancora fissi.
+2. Se compri un biglietto per un seminario in una data precisa, non c'è diritto di recesso, in base all'art. 6:230p lettera e del codice civile olandese. Se l'imprenditore annulla il seminario, ricevi indietro il prezzo del biglietto.
+3. L'imprenditore può spostare un seminario per forza maggiore o malattia. Puoi allora scegliere la nuova data o il rimborso del biglietto.
 
-**Modulo tipo di recesso**
-> A: Hendrik Seegers, [indirizzo], [e-mail]
-> Con la presente comunico che recedo dal nostro contratto relativo a [adesione/prodotto].
-> Ordinato il: [data] – Nome: [nome] – E-mail dell'account: [e-mail] – Data: [data] – (Firma, solo su modulo cartaceo)
+## Articolo 9 – Diritto di recesso
+1. Testi, canzoni, video e foto sul sito si guardano gratis. Per questo non concludi un acquisto.
+2. Una donazione non ha diritto di recesso, perché è un regalo senza controprestazione (articolo 7).
+3. Un biglietto per un seminario in una data precisa non ha diritto di recesso (articolo 8).
 
-## Articolo 9 – Seminari e incontri online
-1. Gli incontri online si svolgono tramite Zoom. Ricevi il link [per e-mail / nell'area membri]. Non condividi il link con altri.
-2. All'uso di Zoom si applicano le condizioni e l'informativa sulla privacy di Zoom.
-3. L'imprenditore può rinviare un seminario per forza maggiore o malattia; hai allora la scelta tra la nuova data e il rimborso.
-4. Le registrazioni degli incontri si fanno solo se è annunciato in anticipo.
+## Articolo 10 – Chat con Henk
+1. Chat con Henk è una chat basata sull'intelligenza artificiale. Le risposte non sono scritte o controllate personalmente da Hendrik Seegers e possono contenere errori.
+2. Le risposte non sono un consiglio medico, psicologico, giuridico o finanziario.
+3. Non sei obbligato a usare la chat. Non condividere dati sulla salute se non vuoi. Vedi l'informativa sulla privacy.
 
-## Articolo 10 – Community, posta e regole di comportamento
-1. Nella community (forum), nell'area video e nella posta tratti gli altri con rispetto. Non è consentito pubblicare contenuti illeciti, offensivi, discriminatori, minacciosi, pornografici o commerciali (spam), che violino i diritti di altri, o condividere dati personali di altri senza consenso.
-2. Resti proprietario di ciò che pubblichi, ma dai all'imprenditore il permesso di mostrarlo sul sito finché è online.
-3. L'imprenditore può rimuovere i contributi e, in caso di violazione grave o ripetuta, bloccare (temporaneamente) il tuo account. Se un'adesione a pagamento termina per questo motivo, la parte pagata in anticipo è rimborsata in proporzione, salvo violazione grave.
-4. Segnala i contenuti illeciti tramite [e-mail]. Rispondiamo il prima possibile.
+## Articolo 11 – Nessun consiglio medico
+Tutti i contenuti sono spirituali e di ispirazione e non sostituiscono l'aiuto di un medico o di un altro operatore sanitario.
 
-## Articolo 11 – "Chatta con Henk" (chat IA)
-1. "Chatta con Henk" è una funzione di chat IA. Le risposte sono generate automaticamente e non sono scritte personalmente da Hendrik Seegers. Possono contenere errori.
-2. Le risposte non sono un consiglio medico, psicologico, giuridico o finanziario (vedi il disclaimer).
-3. Non condividere nella chat dati personali particolari (come quelli sulla tua salute) se non vuoi; vedi l'informativa sulla privacy per il trattamento dei tuoi messaggi.
+## Articolo 12 – Proprietà intellettuale
+Testi, video, audio e immagini sul sito appartengono all'imprenditore o ai licenzianti, salvo diversa indicazione. Puoi guardarli per te. Senza permesso non puoi copiarli, rivenderli o pubblicarli. Canzoni e testi di terzi restano dei titolari dei diritti.
 
-## Articolo 12 – Contenuto spirituale, nessun consiglio medico
-Tutti i contenuti sono di natura spirituale e ispiratrice e non sostituiscono un aiuto medico o psicologico. In caso di disturbi rivolgiti sempre a un medico o a un operatore sanitario.
+## Articolo 13 – Disponibilità
+L'imprenditore cerca di tenere il sito raggiungibile, ma non può garantire che funzioni sempre senza interruzione.
 
-## Articolo 13 – Proprietà intellettuale
-Tutti i contenuti del sito appartengono all'imprenditore o ai licenzianti. L'adesione dà un diritto d'uso personale e non trasferibile. Non è consentito scaricare i contenuti (salvo che siano offerti), copiarli, rivenderli o condividere il tuo account con altri.
+## Articolo 14 – Responsabilità
+1. La responsabilità dell'imprenditore è limitata all'importo che gli hai pagato nei 12 mesi precedenti, salvo dolo o grave imprudenza deliberata.
+2. L'imprenditore non è responsabile delle decisioni che prendi in base ai contenuti o alla chat.
+3. Questi limiti non valgono quando il diritto imperativo dei consumatori dispone altrimenti.
 
-## Articolo 14 – Disponibilità e conformità
-1. L'imprenditore mira a un sito che funzioni bene, ma non può garantire che sia sempre disponibile senza interruzioni. La manutenzione è annunciata in anticipo per quanto possibile.
-2. I contenuti digitali devono essere conformi al contratto. Se qualcosa non funziona come promesso, segnalalo a [e-mail]; l'imprenditore vi pone rimedio entro un termine ragionevole, oppure hai diritto a una riduzione del prezzo o alla risoluzione secondo la legge.
+## Articolo 15 – Reclami e controversie
+1. I reclami si inviano a info@reuniteagain.com. Ricevi una risposta entro 14 giorni.
+2. Se non troviamo un accordo, un consumatore può rivolgersi al giudice competente nei Paesi Bassi.
+3. Si applica il diritto olandese. Un consumatore conserva la protezione delle norme imperative del paese in cui vive.
 
-## Articolo 15 – Responsabilità
-1. La responsabilità dell'imprenditore è limitata all'importo che hai pagato nei 12 mesi precedenti il danno, salvo dolo o imprudenza consapevole.
-2. L'imprenditore non è responsabile delle decisioni che prendi sulla base dei contenuti spirituali o delle risposte dell'IA.
-3. Queste limitazioni non valgono nella misura in cui il diritto imperativo dei consumatori disponga diversamente.
-
-## Articolo 16 – Reclami e controversie
-1. Puoi segnalare i reclami entro un termine ragionevole dalla scoperta a [e-mail]. Ricevi una risposta entro 14 giorni.
-2. Se non troviamo insieme una soluzione, come consumatore puoi rivolgerti al tribunale competente nei Paesi Bassi. [Facoltativo: adesione a una commissione per le controversie, p. es. tramite Stichting Webshop Keurmerk o DigiDispuut: [nome della commissione].]
-3. A tutti i contratti si applica il diritto olandese. Come consumatore conservi la tutela delle norme imperative del paese in cui vivi.
-
-## Articolo 17 – Modifiche
-L'imprenditore può modificare queste condizioni. Le modifiche sono annunciate almeno 30 giorni prima per e-mail o sul sito. Se non sei d'accordo con una modifica, puoi disdire l'adesione senza costi alla data di entrata in vigore.
+## Articolo 16 – Modifiche
+L'imprenditore può modificare queste condizioni. Il nuovo testo sta sul sito. Una modifica non si applica a una donazione o a un biglietto che hai già pagato, salvo che la legge lo consenta.

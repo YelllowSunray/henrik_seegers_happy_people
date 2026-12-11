@@ -198,7 +198,7 @@ export async function HomePageClassic({ locale }: { locale: Locale }) {
         />
       </Section>
 
-      <Section tone="deep">
+      <Section tone="deep" id="donate">
         <Suspense fallback={null}>
           <DonateSection copy={cms?.donate} />
         </Suspense>

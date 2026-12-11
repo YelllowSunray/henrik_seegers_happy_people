@@ -27,6 +27,7 @@ export const HOME_SECTION_BY_PATH: Record<string, string> = {
   "/over-henk": "about",
   "/ontmoeting": "meeting",
   "/seminars": "seminars",
+  "/donaties": "donate",
   "/blog": "blog",
   "/happy-people": "membership",
 };

@@ -16,6 +16,7 @@ import {
 const NAV_PATHS = [
   "/video-bell",
   "/seminars",
+  "/donaties",
   "/vlogs",
   "/blog",
   "/community",
