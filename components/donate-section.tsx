@@ -11,6 +11,9 @@ import {
   DONATION_PRESETS_EUR,
 } from "@/lib/stripe-constants";
 
+/** Set to true to show the amount buttons, donate button and Stripe note again. */
+const SHOW_DONATION_PAYMENT: boolean = false;
+
 export function DonateSection({
   copy,
   titleAs = "h2",
@@ -117,57 +120,61 @@ export function DonateSection({
           className="mt-4 max-w-xl reading-copy reading-copy-ink"
         />
 
-        <p className="mt-8 text-xs font-semibold tracking-[0.16em] text-ink-soft uppercase">
-          {t("chooseAmount")}
-        </p>
-        <div
-          className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4"
-          role="radiogroup"
-          aria-label={t("chooseAmount")}
-        >
-          {DONATION_PRESETS_EUR.map((eur) => {
-            const selected = amountEur === eur;
-            return (
-              <button
-                key={eur}
-                type="button"
-                role="radio"
-                aria-checked={selected}
-                disabled={busy}
-                onClick={() => setAmountEur(eur)}
-                className={`relative flex min-h-[4.5rem] flex-col items-center justify-center border px-3 py-4 transition ${
-                  selected
-                    ? "border-accent bg-accent text-white shadow-[inset_0_0_0_1px_rgba(255,255,255,0.12)]"
-                    : "border-line bg-bg/70 text-ink hover:border-accent/50 hover:bg-bg"
-                }`}
-              >
-                <span className="font-display text-2xl tracking-tight">
-                  €{eur}
-                </span>
-                {selected && (
-                  <span className="mt-1 text-[10px] font-semibold tracking-wide uppercase opacity-90">
-                    {t("selected")}
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </div>
+        {SHOW_DONATION_PAYMENT && (
+          <>
+            <p className="mt-8 text-xs font-semibold tracking-[0.16em] text-ink-soft uppercase">
+              {t("chooseAmount")}
+            </p>
+            <div
+              className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4"
+              role="radiogroup"
+              aria-label={t("chooseAmount")}
+            >
+              {DONATION_PRESETS_EUR.map((eur) => {
+                const selected = amountEur === eur;
+                return (
+                  <button
+                    key={eur}
+                    type="button"
+                    role="radio"
+                    aria-checked={selected}
+                    disabled={busy}
+                    onClick={() => setAmountEur(eur)}
+                    className={`relative flex min-h-[4.5rem] flex-col items-center justify-center border px-3 py-4 transition ${
+                      selected
+                        ? "border-accent bg-accent text-white shadow-[inset_0_0_0_1px_rgba(255,255,255,0.12)]"
+                        : "border-line bg-bg/70 text-ink hover:border-accent/50 hover:bg-bg"
+                    }`}
+                  >
+                    <span className="font-display text-2xl tracking-tight">
+                      €{eur}
+                    </span>
+                    {selected && (
+                      <span className="mt-1 text-[10px] font-semibold tracking-wide uppercase opacity-90">
+                        {t("selected")}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
 
-        <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
-          <button
-            type="button"
-            disabled={busy}
-            onClick={() => void startDonate()}
-            className="inline-flex items-center justify-center rounded-full bg-accent px-8 py-3.5 text-sm font-semibold text-white hover:bg-accent-soft disabled:opacity-60"
-          >
-            {busy ? "…" : t("ctaAmount", { amount: amountEur })}
-          </button>
-          <p className="max-w-xs text-xs leading-relaxed text-ink-soft">
-            {t("secureNote")}
-          </p>
-        </div>
-        {error && <p className="mt-4 text-sm text-red-700">{error}</p>}
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => void startDonate()}
+                className="inline-flex items-center justify-center rounded-full bg-accent px-8 py-3.5 text-sm font-semibold text-white hover:bg-accent-soft disabled:opacity-60"
+              >
+                {busy ? "…" : t("ctaAmount", { amount: amountEur })}
+              </button>
+              <p className="max-w-xs text-xs leading-relaxed text-ink-soft">
+                {t("secureNote")}
+              </p>
+            </div>
+            {error && <p className="mt-4 text-sm text-red-700">{error}</p>}
+          </>
+        )}
       </div>
 
       <aside className="relative overflow-hidden">

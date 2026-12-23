@@ -1,9 +1,6 @@
 import { NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
-import {
-  ADMIN_PASSWORD_HEADER,
-  isValidAdminPassword,
-} from "@/lib/admin-gate";
+import { requireAdmin } from "@/lib/admin-gate.server";
 import { getAdminDb } from "@/lib/firebase/admin";
 import {
   youtubeIdFromUrl,
@@ -16,10 +13,6 @@ function unauthorized() {
     { error: "Niet gemachtigd. De vlog is niet opgeslagen." },
     { status: 401 },
   );
-}
-
-function requireAdmin(req: Request) {
-  return isValidAdminPassword(req.headers.get(ADMIN_PASSWORD_HEADER));
 }
 
 function toPlayableUrl(raw: string) {
@@ -41,7 +34,7 @@ export async function PATCH(
   req: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
   const { id } = await params;
   if (!id) {
     return NextResponse.json({ error: "Ontbrekende vlog." }, { status: 400 });
@@ -114,7 +107,7 @@ export async function DELETE(
   req: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
   const { id } = await params;
   if (!id) {
     return NextResponse.json({ error: "Ontbrekende vlog." }, { status: 400 });

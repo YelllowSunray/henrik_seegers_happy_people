@@ -22,7 +22,7 @@ const navKeys = [
 
 export function SiteHeader({ variant = "hero" }: { variant?: "hero" | "solid" }) {
   const t = useTranslations("nav");
-  const { user, isMember, signOut, loading, enterAdmin } = useAuth();
+  const { user, isMember, signOut, loading, isRealAdmin, setPreviewMode } = useAuth();
   const cms = useCmsOptional();
   const cmsMode = Boolean(cms?.enabled);
   const onHero = variant === "hero";
@@ -118,10 +118,11 @@ export function SiteHeader({ variant = "hero" }: { variant?: "hero" | "solid" })
     if (menuOpen) openingAdmin.current = true;
     commitReadingPin(heldPin.current ?? peekReadingPin());
     setMenuOpen(false);
-    if (pathname === "/") {
+    // Not unlocked yet: follow the link to the password form on /admin.
+    if (pathname === "/" && isRealAdmin) {
       event.preventDefault();
       event.currentTarget.blur();
-      enterAdmin();
+      setPreviewMode("off");
     }
   }
 

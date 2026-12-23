@@ -23,10 +23,7 @@ import {
   getClientDb,
   isFirebaseConfigured,
 } from "@/lib/firebase/client";
-import {
-  ADMIN_PASSWORD,
-  ADMIN_SESSION_KEY,
-} from "@/lib/admin-gate";
+import { ADMIN_SESSION_KEY, readAdminPassword } from "@/lib/admin-gate";
 import {
   isAllowlistedAdminEmail,
   normalizeEmail,
@@ -55,9 +52,8 @@ type AuthContextValue = {
   resetPassword: (email: string) => Promise<void>;
   signOut: () => Promise<void>;
   refreshProfile: () => Promise<void>;
-  /** Open the CMS without a password. Used by /admin. */
-  enterAdmin: () => void;
-  unlockAdmin: (password: string) => boolean;
+  /** Resolves false on a wrong password; throws if the check itself failed. */
+  unlockAdmin: (password: string) => Promise<boolean>;
 };
 
 const AuthContext = createContext<AuthContextValue | null>(null);
@@ -100,13 +96,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [passwordAdmin, setPasswordAdmin] = useState(false);
 
   useEffect(() => {
-    try {
-      if (sessionStorage.getItem(ADMIN_SESSION_KEY) === "1") {
-        setPasswordAdmin(true);
-      }
-    } catch {
-      /* ignore */
-    }
+    if (readAdminPassword()) setPasswordAdmin(true);
   }, []);
 
   const refreshProfile = useCallback(async () => {
@@ -147,24 +137,24 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     writeAdminPreview(mode);
   }, []);
 
-  const enterAdmin = useCallback(() => {
+  const unlockAdmin = useCallback(async (input: string) => {
+    const password = input.trim();
+    const res = await fetch("/api/admin/unlock", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ password }),
+    });
+    if (res.status === 401) return false;
+    if (!res.ok) throw new Error(`Admin unlock failed (${res.status})`);
     try {
-      sessionStorage.setItem(ADMIN_SESSION_KEY, "1");
+      sessionStorage.setItem(ADMIN_SESSION_KEY, password);
     } catch {
       /* ignore */
     }
     setPasswordAdmin(true);
     writeAdminPreview("off");
+    return true;
   }, []);
-
-  const unlockAdmin = useCallback(
-    (password: string) => {
-      if (password !== ADMIN_PASSWORD) return false;
-      enterAdmin();
-      return true;
-    },
-    [enterAdmin],
-  );
 
   const isRealAdmin = Boolean(profile?.isAdmin) || passwordAdmin;
   const viewingAs = isRealAdmin ? previewMode : "off";
@@ -243,7 +233,6 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         if (user) await firebaseSignOut(getClientAuth());
       },
       refreshProfile,
-      enterAdmin,
       unlockAdmin,
     }),
     [
@@ -255,7 +244,6 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       viewingAs,
       setPreviewMode,
       refreshProfile,
-      enterAdmin,
       unlockAdmin,
     ],
   );

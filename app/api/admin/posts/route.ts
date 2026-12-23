@@ -1,17 +1,10 @@
 import { NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
-import {
-  ADMIN_PASSWORD_HEADER,
-  isValidAdminPassword,
-} from "@/lib/admin-gate";
+import { requireAdmin } from "@/lib/admin-gate.server";
 import { getAdminDb } from "@/lib/firebase/admin";
 
 function unauthorized() {
   return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-}
-
-function requireAdmin(req: Request) {
-  return isValidAdminPassword(req.headers.get(ADMIN_PASSWORD_HEADER));
 }
 
 function slugify(value: string) {
@@ -28,7 +21,7 @@ function slugify(value: string) {
 
 /** Create a public Dutch blog post. */
 export async function POST(req: Request) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
 
   const db = getAdminDb();
   if (!db) {

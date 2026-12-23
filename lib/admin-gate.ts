@@ -1,8 +1,12 @@
-/** Simple shared admin gate (password-only). */
-export const ADMIN_PASSWORD = "admin";
-export const ADMIN_SESSION_KEY = "hp_admin_unlocked";
+/** Shared admin gate (password-only). The password itself is checked in admin-gate.server.ts. */
+export const ADMIN_SESSION_KEY = "hp_admin_password";
 export const ADMIN_PASSWORD_HEADER = "x-admin-password";
 
-export function isValidAdminPassword(password: string | null | undefined) {
-  return (password ?? "").trim() === ADMIN_PASSWORD;
+/** Password the admin typed in this tab, after the server accepted it. */
+export function readAdminPassword(): string | null {
+  try {
+    return sessionStorage.getItem(ADMIN_SESSION_KEY);
+  } catch {
+    return null;
+  }
 }

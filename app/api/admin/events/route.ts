@@ -1,17 +1,10 @@
 import { NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
-import {
-  ADMIN_PASSWORD_HEADER,
-  isValidAdminPassword,
-} from "@/lib/admin-gate";
+import { requireAdmin } from "@/lib/admin-gate.server";
 import { getAdminDb } from "@/lib/firebase/admin";
 
 function unauthorized() {
   return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-}
-
-function requireAdmin(req: Request) {
-  return isValidAdminPassword(req.headers.get(ADMIN_PASSWORD_HEADER));
 }
 
 type Body = {
@@ -28,7 +21,7 @@ type Body = {
 
 /** Create or update the next seminar event (password CMS). */
 export async function PUT(req: Request) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
 
   const db = getAdminDb();
   if (!db) {

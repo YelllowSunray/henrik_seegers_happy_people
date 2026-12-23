@@ -1,17 +1,10 @@
 import { NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
-import {
-  ADMIN_PASSWORD_HEADER,
-  isValidAdminPassword,
-} from "@/lib/admin-gate";
+import { requireAdmin } from "@/lib/admin-gate.server";
 import { getAdminDb } from "@/lib/firebase/admin";
 
 function unauthorized() {
   return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-}
-
-function requireAdmin(req: Request) {
-  return isValidAdminPassword(req.headers.get(ADMIN_PASSWORD_HEADER));
 }
 
 type PatchBody = {
@@ -28,7 +21,7 @@ export async function PATCH(
   req: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
   const { id } = await params;
   if (!id) {
     return NextResponse.json({ error: "Missing id" }, { status: 400 });
@@ -84,7 +77,7 @@ export async function DELETE(
   _req: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
-  if (!requireAdmin(_req)) return unauthorized();
+  if (!(await requireAdmin(_req))) return unauthorized();
   const { id } = await params;
   if (!id) {
     return NextResponse.json({ error: "Missing id" }, { status: 400 });

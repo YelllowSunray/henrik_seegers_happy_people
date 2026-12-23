@@ -1,9 +1,6 @@
 import { NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
-import {
-  ADMIN_PASSWORD_HEADER,
-  isValidAdminPassword,
-} from "@/lib/admin-gate";
+import { requireAdmin } from "@/lib/admin-gate.server";
 import { getAdminDb } from "@/lib/firebase/admin";
 import {
   getDefaultHomepageContent,
@@ -18,18 +15,14 @@ function unauthorized() {
   return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 }
 
-function requireAdmin(req: Request) {
-  return isValidAdminPassword(req.headers.get(ADMIN_PASSWORD_HEADER));
-}
-
 export async function GET(req: Request) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
   const content = await fetchHomepageContent();
   return NextResponse.json(content);
 }
 
 export async function PUT(req: Request) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
 
   const db = getAdminDb();
   if (!db) {
@@ -71,7 +64,7 @@ export async function PUT(req: Request) {
 
 /** Seed defaults if missing — same auth as PUT. */
 export async function POST(req: Request) {
-  if (!requireAdmin(req)) return unauthorized();
+  if (!(await requireAdmin(req))) return unauthorized();
   const db = getAdminDb();
   if (!db) {
     return NextResponse.json(

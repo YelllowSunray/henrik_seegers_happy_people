@@ -144,11 +144,17 @@ async function httpContract() {
     ),
   );
 
+  const adminPassword = process.env.CHECK_ADMIN_PASSWORD;
+  if (!adminPassword) {
+    console.log("skip HTTP create (set CHECK_ADMIN_PASSWORD)");
+    return;
+  }
+
   const authed = await fetch(`${base}/api/admin/videos`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "x-admin-password": "admin",
+      "x-admin-password": adminPassword,
     },
     body: JSON.stringify(payload),
     signal: AbortSignal.timeout(8000),
@@ -177,7 +183,7 @@ async function httpContract() {
   if (wrote && saved.video?.id) {
     const del = await fetch(`${base}/api/admin/videos/${saved.video.id}`, {
       method: "DELETE",
-      headers: { "x-admin-password": "admin" },
+      headers: { "x-admin-password": adminPassword },
       signal: AbortSignal.timeout(8000),
     });
     assert("HTTP cleanup DELETE", del.ok, `status ${del.status}`);
