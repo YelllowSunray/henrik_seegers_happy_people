@@ -9,7 +9,7 @@ import { verifyBearerUser } from "@/lib/auth-server";
  * node -e 'const c=require("crypto"),s=c.randomBytes(16);console.log(s.toString("hex")+":"+c.scryptSync(process.argv[1],s,32).toString("hex"))' NEW_PASSWORD
  */
 const ADMIN_PASSWORD_HASH =
-  "af38b719f0fd2c8a2ef942b0305d3782:20a164f33c21244807cf2efa65d304f170a844499e924dfb961cdd2fb1fc8f21";
+  "d362e0488cbbd95edb14ebe58d99b6df:329bb4087cfb3e86fbd2d62d243fbca80e4778709f6f217ef2eb3bbcb733ac94";
 
 export async function isValidAdminPassword(
   password: string | null | undefined,
